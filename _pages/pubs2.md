@@ -11,6 +11,17 @@ permalink: /publications/
 ## 2025
 
 <details>
+  <summary><strong>Mapping Bangladeshi brick kilns and their air quality-related health harms.</strong> Development of a pollution source prioritization system that identifies the location, type, activity, and estimated health harm of all 9,187 brick kilns in Bangladesh, so as to aid government enforcement of environmental regulations in a resource-constrained setting. </summary>
+  <p style="margin-left: 20px; font-size: 0.9em;">
+    <strong> Thakrar, S. </strong>, Boyd, D., Yu, X., Ahmed, S.R., Mattsson, M.
+    <em>Mapping the health harm of Bangladeshi brick kilns</em><br>
+    <span style="font-style: italic;">In Submission.</span>
+    <a href="https://doi.org/10.31223/X5CM82" title="brick kilns preprint">Preprint</a>,
+    <a href="https://zenodo.org/records/15516264" title="brick kilns data">Data</a>
+  </p>
+</details>
+
+<details>
   <summary><strong>The future of UK indoor air.</strong> A review of what we know (and don't know!) about the future of indoor air quality in wealthy, heating-dominated countries (e.g., the United Kingdom), including under Net Zero policies. </summary>
   <p style="margin-left: 20px; font-size: 0.9em;">
     Booker, D., Petrou, G., Chatzidiakou, L.,Das, D., Farooq, F., Ferguson, L., Jutila, O.E.I., Milczewska, K., Modlich, M., Moreno Rangel, A., <strong> Thakrar, S.K. </strong>, Yeoman, A.M., Davies, Mead, M.I., Miller, M.R., Wild, O., Shi, Z., Mavrogianni, A., Doherty, R.M.
