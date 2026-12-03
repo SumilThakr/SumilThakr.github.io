@@ -11,8 +11,8 @@ redirect_from:
     {
       "@context": "https://schema.org",
       "@type": "Person",
-      "affiliation": "University of Minnesota",
-      "image": "{{ BASE_PATH }}/images/profile.jpg",
+      "affiliation": "University of Edinburgh",
+      "image": "https://www.sumil.me/images/sumil_thakrar.jpg",
       "jobTitle": "researcher",
       "name": "Sumil Thakrar",
       "additionalName": "Sumil K. Thakrar",
@@ -25,11 +25,9 @@ redirect_from:
       "https://orcid.org/0000-0003-2205-3333"]
     }
 </script>
-I am currently a Patience Cowie Research Fellow at the [School of GeoSciences](https://geosciences.ed.ac.uk/), University of Edinburgh.
+I am an atmospheric scientist focused on air quality, the most important known environmental health risk. I am currently an independent research fellow at the [School of GeoSciences](https://geosciences.ed.ac.uk/), University of Edinburgh.
 
-My research seeks to quantify the environmental social costs and benefits of our decisions to inform sustainable development. To this end, I develop, integrate, and apply models that can simulate the environmental consequences of our decisions.
+I developed [ORBIT](https://eartharxiv.org/repository/view/15460/), an air quality model for South Asia that can be run on a laptop instead of a supercomputer (~23 min per simulated month, 8 CPU cores, 3.6 GB memory) and nevertheless exceeds published goal benchmarks for model performance (R: 0.75, normalised mean error: 21.7%, normalised mean bias: −4.1%). ORBIT is hosted by the [World Bank](https://www.worldbank.org/en/brief/2026/10/06/orbit) and is open-source (code [here](https://github.com/SumilThakr/orbit)).
 
-Previously, my postdoc was in the Department of Applied Economics (University of Minnesota), my Ph.D. was in Bioproducts & Biosystems Engineering (University of Minnesota), and my undergraduate/Masters was in Physics & Philosophy (University of Oxford). I am currently affiliated with the [Natural Capital Project](https://naturalcapitalproject.stanford.edu/people) (Stanford University), [The Earth Economy Modellers](https://natcapteems.umn.edu/) (University of Minnesota), the [Health & Equity Impacts of Climate Change Mitigation](https://heiccam.org/team/#ecrs) Team (HEICCAM), and the Nature Transition Support Programme (NTSP).
-
-Please find details on my [publications](https://www.sumil.me/publications/), [teaching & outreach](https://www.sumil.me/teaching-outreach/).
+Outside of air quality, I have broad interests in environmental science, policy, and engineering. Please find details on my [publications](https://www.sumil.me/publications/), [teaching & outreach](https://www.sumil.me/teaching-outreach/).
 

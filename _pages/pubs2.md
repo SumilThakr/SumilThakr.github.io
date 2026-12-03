@@ -8,6 +8,43 @@ permalink: /publications/
   <div class="wordwrap">See <a href="{{site.author.googlescholar}}">my Google Scholar profile</a> for further details.</div>
 {% endif %}
 
+## 2026
+
+<details>
+  <summary><strong>ORBIT.</strong> A second-generation, reduced-complexity air quality model for South Asia, that can run in around 23 minutes/simulated month, on a laptop instead of a supercomputer. ORBIT passes all goal benchmarks for performance against measurements. </summary>
+  <p style="margin-left: 20px; font-size: 0.9em;">
+    <strong>Thakrar, S.K.</strong>
+    <em>ORBIT v1: A new, reduced-complexity air quality model for South Asia</em><br>
+    <span style="font-style: italic;">EarthArXiv.</span>
+    <a href="https://eartharxiv.org/repository/view/15460/" title="ORBIT preprint">Preprint</a>,
+    <a href="https://doi.org/10.5281/zenodo.23064135" title="ORBIT data">Data</a>,
+    <a href="https://doi.org/10.5281/zenodo.23045030" title="ORBIT research brief">Brief</a>,
+    <a href="https://www.youtube.com/watch?v=PJImtAX2Wkw" title="ORBIT model overview video">Model overview video</a>,
+    <a href="https://www.youtube.com/watch?v=BhjvNOp8ZpY" title="ORBIT technical model description video">Technical model description video</a>,
+    <a href="https://www.worldbank.org/en/brief/2026/10/06/orbit" title="ORBIT World Bank website">World Bank website</a>
+  </p>
+</details>
+
+<details>
+  <summary><strong>SEALS.</strong> Development of a global, open source, high-resolution, computationally-efficient land-use change and spatial downscaling model. </summary>
+  <p style="margin-left: 20px; font-size: 0.9em;">
+    Johnson, J.A., Colesanti Senni, C., <strong>Thakrar, S.K.</strong>, von Jeetze, P.
+    <em>Projecting global changes in land use and ecosystem services using SEALS (Spatial Economic Allocation Landscape Simulator) version 2.0</em><br>
+    <span style="font-style: italic;">EGUsphere (in review for Geoscientific Model Development).</span>
+    <a href="https://doi.org/10.5194/egusphere-2026-5027" title="SEALS preprint">Preprint</a>
+  </p>
+</details>
+
+<details>
+  <summary><strong>Air quality impacts of international trade.</strong> Estimating the cross-border air quality-driven health impacts of every industry across all countries worldwide. </summary>
+  <p style="margin-left: 20px; font-size: 0.9em;">
+    Wang, S., <strong>Thakrar, S.K.</strong>, Johnson, J.A., Tessum, C.W.
+    <em>International trade and air-quality-related mortality</em><br>
+    <span style="font-style: italic;">Nature Communications.</span>
+    <a href="https://doi.org/10.1038/s41467-026-71408-w" title="trade and air quality">Paper</a>
+  </p>
+</details>
+
 ## 2025
 
 <details>
@@ -42,16 +79,6 @@ permalink: /publications/
 </details>
 
 ## 2024
-
-<details>
-  <summary><strong>SEALS.</strong> Development of a global, open source, high-resolution, computationally-efficient land-use change and spatial downscaling model. </summary>
-  <p style="margin-left: 20px; font-size: 0.9em;">
-    Johnson, J. A., <strong>Thakrar, S.K.</strong>
-    <em>Projecting Global Changes in Land Use and Ecosystem Services Using SEALS (Spatial Economic Allocation Landscape Simulator)</em><br>
-    <span style="font-style: italic;">EarthArXiv.</span>
-    <a href="https://doi.org/10.31223/X5GX36" title="SEALS preprint">Preprint</a>
-  </p>
-</details>
 
 <details>
   <summary><strong>Air quality health impacts of India's coal plants.</strong> A quarter of the air quality-related health impacts of India's coal-powered electricity (~43,600 deaths/year) are from units that generate just 3.5% of the total energy. </summary>
